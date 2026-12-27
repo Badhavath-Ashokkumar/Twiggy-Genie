@@ -1,0 +1,515 @@
+{
+  "notice": "FICTIONAL DEMO DATA \u2014 not real businesses or live availability",
+  "restaurants": [
+    {
+      "restaurant_id": "R00",
+      "name": "Bengaluru Kitchen 1",
+      "city": "Bengaluru",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R01",
+      "name": "Bengaluru Kitchen 2",
+      "city": "Bengaluru",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 12.9796,
+      "lng": 77.6006,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R02",
+      "name": "Bengaluru Kitchen 3",
+      "city": "Bengaluru",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 12.9876,
+      "lng": 77.6066,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R03",
+      "name": "Bengaluru Kitchen 4",
+      "city": "Bengaluru",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 12.9956,
+      "lng": 77.6126,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R04",
+      "name": "Bengaluru Kitchen 5",
+      "city": "Bengaluru",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 13.0036,
+      "lng": 77.6186,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R10",
+      "name": "Hyderabad Kitchen 1",
+      "city": "Hyderabad",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 17.385,
+      "lng": 78.4867,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R11",
+      "name": "Hyderabad Kitchen 2",
+      "city": "Hyderabad",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 17.393,
+      "lng": 78.4927,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R12",
+      "name": "Hyderabad Kitchen 3",
+      "city": "Hyderabad",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 17.401,
+      "lng": 78.4987,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R13",
+      "name": "Hyderabad Kitchen 4",
+      "city": "Hyderabad",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 17.409,
+      "lng": 78.5047,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R14",
+      "name": "Hyderabad Kitchen 5",
+      "city": "Hyderabad",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 17.417,
+      "lng": 78.5107,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R20",
+      "name": "Mumbai Kitchen 1",
+      "city": "Mumbai",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 19.076,
+      "lng": 72.8777,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R21",
+      "name": "Mumbai Kitchen 2",
+      "city": "Mumbai",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 19.084,
+      "lng": 72.8837,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R22",
+      "name": "Mumbai Kitchen 3",
+      "city": "Mumbai",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 19.092,
+      "lng": 72.8897,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R23",
+      "name": "Mumbai Kitchen 4",
+      "city": "Mumbai",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 19.1,
+      "lng": 72.8957,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R24",
+      "name": "Mumbai Kitchen 5",
+      "city": "Mumbai",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 19.108,
+      "lng": 72.9017,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R30",
+      "name": "Delhi Kitchen 1",
+      "city": "Delhi",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 28.6139,
+      "lng": 77.209,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R31",
+      "name": "Delhi Kitchen 2",
+      "city": "Delhi",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 28.6219,
+      "lng": 77.215,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R32",
+      "name": "Delhi Kitchen 3",
+      "city": "Delhi",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 28.6299,
+      "lng": 77.221,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R33",
+      "name": "Delhi Kitchen 4",
+      "city": "Delhi",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 28.6379,
+      "lng": 77.227,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R34",
+      "name": "Delhi Kitchen 5",
+      "city": "Delhi",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 28.6459,
+      "lng": 77.233,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R40",
+      "name": "Chennai Kitchen 1",
+      "city": "Chennai",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R41",
+      "name": "Chennai Kitchen 2",
+      "city": "Chennai",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 13.0907,
+      "lng": 80.2767,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R42",
+      "name": "Chennai Kitchen 3",
+      "city": "Chennai",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 13.0987,
+      "lng": 80.2827,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R43",
+      "name": "Chennai Kitchen 4",
+      "city": "Chennai",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 13.1067,
+      "lng": 80.2887,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R44",
+      "name": "Chennai Kitchen 5",
+      "city": "Chennai",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 13.1147,
+      "lng": 80.2947,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R50",
+      "name": "Pune Kitchen 1",
+      "city": "Pune",
+      "area": "Demo Zone 1",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 3.6,
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R51",
+      "name": "Pune Kitchen 2",
+      "city": "Pune",
+      "area": "Demo Zone 2",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 3.9,
+      "lat": 18.5284,
+      "lng": 73.8627,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R52",
+      "name": "Pune Kitchen 3",
+      "city": "Pune",
+      "area": "Demo Zone 3",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.2,
+      "lat": 18.5364,
+      "lng": 73.8687,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R53",
+      "name": "Pune Kitchen 4",
+      "city": "Pune",
+      "area": "Demo Zone 4",
+      "cuisines": [
+        "Indian",
+        "Chinese"
+      ],
+      "rating": 4.5,
+      "lat": 18.5444,
+      "lng": 73.8747,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": true,
+      "description": "Fictional sample restaurant for local development and testing."
+    },
+    {
+      "restaurant_id": "R54",
+      "name": "Pune Kitchen 5",
+      "city": "Pune",
+      "area": "Demo Zone 5",
+      "cuisines": [
+        "Indian",
+        "South Indian"
+      ],
+      "rating": 4.8,
+      "lat": 18.5524,
+      "lng": 73.8807,
+      "opens_at": "00:00",
+      "closes_at": "00:00",
+      "is_open": false,
+      "description": "Fictional sample restaurant for local development and testing."
+    }
+  ]
+}

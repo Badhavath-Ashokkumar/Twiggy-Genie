@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f46b45"><meta name="description" content="Twiggy Genie — an AI food discovery and ordering demo with dietary and allergen-aware recommendations."><title>Twiggy Genie — Food, made personal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Twiggy <span>Genie</span></h1><nav hidden id="nav"><button id="new-chat">New chat</button><button id="edit-profile">Profile</button><button id="logout">Log out</button></nav></header>
+
+<form id="auth" class="card" hidden>
+  <h2 id="auth-title">Log in</h2>
+  <label class="creds">Email <input name="email" type="email" autocomplete="username"></label>
+  <label class="creds">Password (8+ characters) <input name="password" type="password" autocomplete="current-password"></label>
+  <div id="profile-fields" hidden>
+    <label>Name <input name="name"></label>
+    <label>Delivery address <input name="address"></label>
+    <label>City <select name="city"></select></label>
+    <label>Diet <select name="diet"><option value="veg">Vegetarian</option><option value="jain">Jain</option><option value="eggetarian">Eggetarian</option><option value="nonveg">Non-vegetarian</option></select></label>
+    <label>Allergens (comma separated) <input name="allergens" placeholder="peanut, dairy"></label>
+    <label>Default budget ₹ <input name="budget" type="number" min="1" value="500"></label>
+  </div>
+  <p class="error" id="auth-error"></p>
+  <button class="primary" id="auth-submit">Log in</button>
+  <button type="button" id="auth-toggle" class="link">Create an account</button>
+</form>
+
+<main id="app" hidden>
+  <section id="discover" class="discover-panel">
+    <div class="hero"><div><p class="eyebrow">YOUR FOOD, YOUR WAY</p><h2>Cravings? Genie’s got you.</h2><p>Discover dishes that respect your diet, allergies and budget.</p></div><div class="hero-mark" aria-hidden="true">✦</div></div>
+    <div class="discover-tools"><input id="food-search" type="search" placeholder="Search biryani, dosa, paneer…" aria-label="Search food"><button id="food-search-btn" class="primary">Search</button></div>
+    <div class="filter-row" aria-label="Food filters"><button class="filter active" data-filter="all">All dishes</button><button class="filter" data-filter="veg">Vegetarian</button><button class="filter" data-filter="under200">Under ₹200</button></div>
+    <div class="section-heading"><div><h2>Popular near you</h2><p id="discover-note" class="muted">Recommendations follow your saved food preferences. Photos are illustrative.</p></div><button id="refresh-discover" class="quiet">Refresh</button></div>
+    <div id="food-grid" class="food-grid"><div class="loading">Finding tasty options…</div></div>
+  </section>
+  <section id="chat">
+    <div id="ai-status" class="notice" hidden></div>
+    <div id="messages" aria-live="polite"></div>
+    <form id="composer">
+      <button type="button" id="mic" title="Speak your order">🎤</button>
+      <input id="input" placeholder="Ask Genie: spicy food under ₹300, no peanuts…" autocomplete="off" maxlength="1000">
+      <button class="primary" id="send">Send</button>
+    </form>
+    <label class="speak"><input type="checkbox" id="speak"> Read replies aloud</label>
+  </section>
+  <aside>
+    <div class="card"><h2>🛍 Your cart</h2><div id="cart"></div><p class="muted">Orders are simulated in this demo.</p></div>
+    <div class="card"><h2>📦 Your orders</h2><div id="orders"></div></div>
+    <details class="card"><summary>Connect your AI assistant (MCP)</summary>
+      <p>Endpoint: <code id="mcp-url"></code></p>
+      <button id="mcp-token">Create token</button><pre id="mcp-out"></pre>
+    </details>
+  </aside>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>

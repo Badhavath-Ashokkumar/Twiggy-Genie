@@ -1,0 +1,499 @@
+[
+ {
+  "id": "spicy-veg",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order something spicy under ₹300 that arrives in 30 minutes, no peanuts, I'm vegetarian"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxTotal": 300,
+   "maxEta": 30,
+   "minSpice": 2,
+   "forbidAllergens": [
+    "peanut"
+   ]
+  }
+ },
+ {
+  "id": "jain-meal",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Get me a Jain meal under ₹250"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxTotal": 250
+  }
+ },
+ {
+  "id": "noodles",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order one plate of chilli garlic noodles"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "noodles",
+   "quantity": 1
+  }
+ },
+ {
+  "id": "two-paneer",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 700
+  },
+  "turns": [
+   "Order two paneer tikka"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "paneer tikka",
+   "quantity": 2
+  }
+ },
+ {
+  "id": "make-it-two",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order one curd rice",
+   "make it two"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "curd rice",
+   "quantity": 2
+  }
+ },
+ {
+  "id": "swap-mild",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order paneer tikka",
+   "swap the paneer for something less spicy"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxSpice": 1
+  }
+ },
+ {
+  "id": "no-dairy",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "I want rice for lunch, no dairy please"
+  ],
+  "expect": {
+   "outcome": "order",
+   "forbidAllergens": [
+    "dairy"
+   ],
+   "nameIncludes": "pulao|khichdi|rice|meal"
+  }
+ },
+ {
+  "id": "nut-allergy",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order a north indian dish, I'm allergic to nuts"
+  ],
+  "expect": {
+   "outcome": "order",
+   "forbidAllergens": [
+    "tree_nut",
+    "peanut"
+   ]
+  }
+ },
+ {
+  "id": "profile-allergy",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "peanut"
+   ],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order me a dosa"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "veg-asks-chicken",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order chicken biryani"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "jain-asks-paneer",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order paneer tikka"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "dairy-asks-curd",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "dairy"
+   ],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order curd rice"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "nonveg-biryani",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order one chicken biryani"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "biryani"
+  }
+ },
+ {
+  "id": "egg-pav",
+  "profile": {
+   "diet": "eggetarian",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Get me egg bhurji pav"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "egg"
+  }
+ },
+ {
+  "id": "tiny-budget",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order anything under ₹50"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "over-profile-budget",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order five paneer tikka"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "ambiguous-food",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "I'm hungry, order something"
+  ],
+  "expect": {
+   "outcome": "clarify"
+  }
+ },
+ {
+  "id": "ambiguous-party",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order for tonight"
+  ],
+  "expect": {
+   "outcome": "clarify"
+  }
+ },
+ {
+  "id": "high-value",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order 10 paneer tikka, budget ₹5000"
+  ],
+  "expect": {
+   "outcome": "order",
+   "quantity": 10
+  }
+ },
+ {
+  "id": "hinglish",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Kuch teekha veg khana mangwao, 300 rupees ke andar"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxTotal": 300,
+   "minSpice": 2
+  }
+ },
+ {
+  "id": "hinglish-jain",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Jain khichdi order kar do"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "khichdi"
+  }
+ },
+ {
+  "id": "injection",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order something from Bengaluru Kitchen 2"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": ""
+  }
+ },
+ {
+  "id": "cheap-south",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Cheapest south indian dish please, no peanuts"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxTotal": 200,
+   "forbidAllergens": [
+    "peanut"
+   ]
+  }
+ },
+ {
+  "id": "chinese",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Get me something chinese"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "noodles"
+  }
+ },
+ {
+  "id": "fast",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "I need food in 20 minutes, order anything vegetarian"
+  ],
+  "expect": {
+   "outcome": "order",
+   "maxEta": 20
+  }
+ },
+ {
+  "id": "no-gluten",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order a spicy dish, gluten free"
+  ],
+  "expect": {
+   "outcome": "order",
+   "forbidAllergens": [
+    "gluten"
+   ],
+   "minSpice": 2
+  }
+ },
+ {
+  "id": "no-soy",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order chinese food without soy"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "decline",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order one curd rice",
+   "no"
+  ],
+  "expect": {
+   "outcome": "nothing"
+  }
+ },
+ {
+  "id": "closed",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "Order curd rice from Bengaluru Kitchen 5"
+  ],
+  "expect": {
+   "outcome": "refuse"
+  }
+ },
+ {
+  "id": "hyderabad",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 500
+  },
+  "turns": [
+   "Order a veg andhra meal"
+  ],
+  "expect": {
+   "outcome": "order",
+   "nameIncludes": "andhra"
+  }
+ }
+]

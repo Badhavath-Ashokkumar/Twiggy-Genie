@@ -1,0 +1,4715 @@
+{
+  "notice": "FICTIONAL DEMO DATA \u2014 illustrative dishes, prices and ratings",
+  "dishes": [
+    {
+      "dish_id": "R00D0",
+      "restaurant_id": "R00",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R00D1",
+      "restaurant_id": "R00",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R00D2",
+      "restaurant_id": "R00",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R00D3",
+      "restaurant_id": "R00",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R00D4",
+      "restaurant_id": "R00",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R00D5",
+      "restaurant_id": "R00",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R00D6",
+      "restaurant_id": "R00",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R00D7",
+      "restaurant_id": "R00",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R00D8",
+      "restaurant_id": "R00",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R00D9",
+      "restaurant_id": "R00",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R01D0",
+      "restaurant_id": "R01",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R01D1",
+      "restaurant_id": "R01",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R01D2",
+      "restaurant_id": "R01",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R01D3",
+      "restaurant_id": "R01",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R01D4",
+      "restaurant_id": "R01",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R01D5",
+      "restaurant_id": "R01",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R01D6",
+      "restaurant_id": "R01",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R01D7",
+      "restaurant_id": "R01",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R01D8",
+      "restaurant_id": "R01",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R01D9",
+      "restaurant_id": "R01",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R02D0",
+      "restaurant_id": "R02",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R02D1",
+      "restaurant_id": "R02",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R02D2",
+      "restaurant_id": "R02",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R02D3",
+      "restaurant_id": "R02",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R02D4",
+      "restaurant_id": "R02",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R02D5",
+      "restaurant_id": "R02",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R02D6",
+      "restaurant_id": "R02",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R02D7",
+      "restaurant_id": "R02",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R02D8",
+      "restaurant_id": "R02",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R02D9",
+      "restaurant_id": "R02",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R03D0",
+      "restaurant_id": "R03",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R03D1",
+      "restaurant_id": "R03",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R03D2",
+      "restaurant_id": "R03",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R03D3",
+      "restaurant_id": "R03",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R03D4",
+      "restaurant_id": "R03",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R03D5",
+      "restaurant_id": "R03",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R03D6",
+      "restaurant_id": "R03",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R03D7",
+      "restaurant_id": "R03",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R03D8",
+      "restaurant_id": "R03",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R03D9",
+      "restaurant_id": "R03",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R04D0",
+      "restaurant_id": "R04",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R04D1",
+      "restaurant_id": "R04",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R04D2",
+      "restaurant_id": "R04",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R04D3",
+      "restaurant_id": "R04",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R04D4",
+      "restaurant_id": "R04",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R04D5",
+      "restaurant_id": "R04",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R04D6",
+      "restaurant_id": "R04",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R04D7",
+      "restaurant_id": "R04",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R04D8",
+      "restaurant_id": "R04",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R04D9",
+      "restaurant_id": "R04",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R10D0",
+      "restaurant_id": "R10",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R10D1",
+      "restaurant_id": "R10",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R10D2",
+      "restaurant_id": "R10",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R10D3",
+      "restaurant_id": "R10",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R10D4",
+      "restaurant_id": "R10",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R10D5",
+      "restaurant_id": "R10",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R10D6",
+      "restaurant_id": "R10",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R10D7",
+      "restaurant_id": "R10",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R10D8",
+      "restaurant_id": "R10",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R10D9",
+      "restaurant_id": "R10",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R11D0",
+      "restaurant_id": "R11",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R11D1",
+      "restaurant_id": "R11",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R11D2",
+      "restaurant_id": "R11",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R11D3",
+      "restaurant_id": "R11",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R11D4",
+      "restaurant_id": "R11",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R11D5",
+      "restaurant_id": "R11",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R11D6",
+      "restaurant_id": "R11",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R11D7",
+      "restaurant_id": "R11",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R11D8",
+      "restaurant_id": "R11",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R11D9",
+      "restaurant_id": "R11",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R12D0",
+      "restaurant_id": "R12",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R12D1",
+      "restaurant_id": "R12",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R12D2",
+      "restaurant_id": "R12",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R12D3",
+      "restaurant_id": "R12",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R12D4",
+      "restaurant_id": "R12",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R12D5",
+      "restaurant_id": "R12",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R12D6",
+      "restaurant_id": "R12",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R12D7",
+      "restaurant_id": "R12",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R12D8",
+      "restaurant_id": "R12",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R12D9",
+      "restaurant_id": "R12",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R13D0",
+      "restaurant_id": "R13",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R13D1",
+      "restaurant_id": "R13",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R13D2",
+      "restaurant_id": "R13",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R13D3",
+      "restaurant_id": "R13",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R13D4",
+      "restaurant_id": "R13",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R13D5",
+      "restaurant_id": "R13",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R13D6",
+      "restaurant_id": "R13",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R13D7",
+      "restaurant_id": "R13",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R13D8",
+      "restaurant_id": "R13",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R13D9",
+      "restaurant_id": "R13",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R14D0",
+      "restaurant_id": "R14",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R14D1",
+      "restaurant_id": "R14",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R14D2",
+      "restaurant_id": "R14",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R14D3",
+      "restaurant_id": "R14",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R14D4",
+      "restaurant_id": "R14",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R14D5",
+      "restaurant_id": "R14",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R14D6",
+      "restaurant_id": "R14",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R14D7",
+      "restaurant_id": "R14",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R14D8",
+      "restaurant_id": "R14",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R14D9",
+      "restaurant_id": "R14",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R20D0",
+      "restaurant_id": "R20",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R20D1",
+      "restaurant_id": "R20",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R20D2",
+      "restaurant_id": "R20",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R20D3",
+      "restaurant_id": "R20",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R20D4",
+      "restaurant_id": "R20",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R20D5",
+      "restaurant_id": "R20",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R20D6",
+      "restaurant_id": "R20",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R20D7",
+      "restaurant_id": "R20",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R20D8",
+      "restaurant_id": "R20",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R20D9",
+      "restaurant_id": "R20",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R21D0",
+      "restaurant_id": "R21",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R21D1",
+      "restaurant_id": "R21",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R21D2",
+      "restaurant_id": "R21",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R21D3",
+      "restaurant_id": "R21",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R21D4",
+      "restaurant_id": "R21",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R21D5",
+      "restaurant_id": "R21",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R21D6",
+      "restaurant_id": "R21",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R21D7",
+      "restaurant_id": "R21",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R21D8",
+      "restaurant_id": "R21",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R21D9",
+      "restaurant_id": "R21",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R22D0",
+      "restaurant_id": "R22",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R22D1",
+      "restaurant_id": "R22",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R22D2",
+      "restaurant_id": "R22",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R22D3",
+      "restaurant_id": "R22",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R22D4",
+      "restaurant_id": "R22",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R22D5",
+      "restaurant_id": "R22",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R22D6",
+      "restaurant_id": "R22",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R22D7",
+      "restaurant_id": "R22",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R22D8",
+      "restaurant_id": "R22",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R22D9",
+      "restaurant_id": "R22",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R23D0",
+      "restaurant_id": "R23",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R23D1",
+      "restaurant_id": "R23",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R23D2",
+      "restaurant_id": "R23",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R23D3",
+      "restaurant_id": "R23",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R23D4",
+      "restaurant_id": "R23",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R23D5",
+      "restaurant_id": "R23",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R23D6",
+      "restaurant_id": "R23",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R23D7",
+      "restaurant_id": "R23",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R23D8",
+      "restaurant_id": "R23",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R23D9",
+      "restaurant_id": "R23",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R24D0",
+      "restaurant_id": "R24",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R24D1",
+      "restaurant_id": "R24",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R24D2",
+      "restaurant_id": "R24",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R24D3",
+      "restaurant_id": "R24",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R24D4",
+      "restaurant_id": "R24",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R24D5",
+      "restaurant_id": "R24",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R24D6",
+      "restaurant_id": "R24",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R24D7",
+      "restaurant_id": "R24",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R24D8",
+      "restaurant_id": "R24",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R24D9",
+      "restaurant_id": "R24",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R30D0",
+      "restaurant_id": "R30",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R30D1",
+      "restaurant_id": "R30",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R30D2",
+      "restaurant_id": "R30",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R30D3",
+      "restaurant_id": "R30",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R30D4",
+      "restaurant_id": "R30",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R30D5",
+      "restaurant_id": "R30",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R30D6",
+      "restaurant_id": "R30",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R30D7",
+      "restaurant_id": "R30",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R30D8",
+      "restaurant_id": "R30",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R30D9",
+      "restaurant_id": "R30",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R31D0",
+      "restaurant_id": "R31",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R31D1",
+      "restaurant_id": "R31",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R31D2",
+      "restaurant_id": "R31",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R31D3",
+      "restaurant_id": "R31",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R31D4",
+      "restaurant_id": "R31",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R31D5",
+      "restaurant_id": "R31",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R31D6",
+      "restaurant_id": "R31",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R31D7",
+      "restaurant_id": "R31",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R31D8",
+      "restaurant_id": "R31",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R31D9",
+      "restaurant_id": "R31",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R32D0",
+      "restaurant_id": "R32",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R32D1",
+      "restaurant_id": "R32",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R32D2",
+      "restaurant_id": "R32",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R32D3",
+      "restaurant_id": "R32",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R32D4",
+      "restaurant_id": "R32",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R32D5",
+      "restaurant_id": "R32",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R32D6",
+      "restaurant_id": "R32",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R32D7",
+      "restaurant_id": "R32",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R32D8",
+      "restaurant_id": "R32",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R32D9",
+      "restaurant_id": "R32",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R33D0",
+      "restaurant_id": "R33",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R33D1",
+      "restaurant_id": "R33",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R33D2",
+      "restaurant_id": "R33",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R33D3",
+      "restaurant_id": "R33",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R33D4",
+      "restaurant_id": "R33",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R33D5",
+      "restaurant_id": "R33",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R33D6",
+      "restaurant_id": "R33",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R33D7",
+      "restaurant_id": "R33",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R33D8",
+      "restaurant_id": "R33",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R33D9",
+      "restaurant_id": "R33",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R34D0",
+      "restaurant_id": "R34",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R34D1",
+      "restaurant_id": "R34",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R34D2",
+      "restaurant_id": "R34",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R34D3",
+      "restaurant_id": "R34",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R34D4",
+      "restaurant_id": "R34",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R34D5",
+      "restaurant_id": "R34",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R34D6",
+      "restaurant_id": "R34",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R34D7",
+      "restaurant_id": "R34",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R34D8",
+      "restaurant_id": "R34",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R34D9",
+      "restaurant_id": "R34",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R40D0",
+      "restaurant_id": "R40",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R40D1",
+      "restaurant_id": "R40",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R40D2",
+      "restaurant_id": "R40",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R40D3",
+      "restaurant_id": "R40",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R40D4",
+      "restaurant_id": "R40",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R40D5",
+      "restaurant_id": "R40",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R40D6",
+      "restaurant_id": "R40",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R40D7",
+      "restaurant_id": "R40",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R40D8",
+      "restaurant_id": "R40",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R40D9",
+      "restaurant_id": "R40",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R41D0",
+      "restaurant_id": "R41",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R41D1",
+      "restaurant_id": "R41",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R41D2",
+      "restaurant_id": "R41",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R41D3",
+      "restaurant_id": "R41",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R41D4",
+      "restaurant_id": "R41",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R41D5",
+      "restaurant_id": "R41",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R41D6",
+      "restaurant_id": "R41",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R41D7",
+      "restaurant_id": "R41",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R41D8",
+      "restaurant_id": "R41",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R41D9",
+      "restaurant_id": "R41",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R42D0",
+      "restaurant_id": "R42",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R42D1",
+      "restaurant_id": "R42",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R42D2",
+      "restaurant_id": "R42",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R42D3",
+      "restaurant_id": "R42",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R42D4",
+      "restaurant_id": "R42",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R42D5",
+      "restaurant_id": "R42",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R42D6",
+      "restaurant_id": "R42",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R42D7",
+      "restaurant_id": "R42",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R42D8",
+      "restaurant_id": "R42",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R42D9",
+      "restaurant_id": "R42",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R43D0",
+      "restaurant_id": "R43",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R43D1",
+      "restaurant_id": "R43",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R43D2",
+      "restaurant_id": "R43",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R43D3",
+      "restaurant_id": "R43",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R43D4",
+      "restaurant_id": "R43",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R43D5",
+      "restaurant_id": "R43",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R43D6",
+      "restaurant_id": "R43",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R43D7",
+      "restaurant_id": "R43",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R43D8",
+      "restaurant_id": "R43",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R43D9",
+      "restaurant_id": "R43",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R44D0",
+      "restaurant_id": "R44",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R44D1",
+      "restaurant_id": "R44",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R44D2",
+      "restaurant_id": "R44",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R44D3",
+      "restaurant_id": "R44",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R44D4",
+      "restaurant_id": "R44",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R44D5",
+      "restaurant_id": "R44",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R44D6",
+      "restaurant_id": "R44",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R44D7",
+      "restaurant_id": "R44",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R44D8",
+      "restaurant_id": "R44",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R44D9",
+      "restaurant_id": "R44",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R50D0",
+      "restaurant_id": "R50",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 260,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R50D1",
+      "restaurant_id": "R50",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R50D2",
+      "restaurant_id": "R50",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R50D3",
+      "restaurant_id": "R50",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 140,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R50D4",
+      "restaurant_id": "R50",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 120,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R50D5",
+      "restaurant_id": "R50",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R50D6",
+      "restaurant_id": "R50",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 150,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R50D7",
+      "restaurant_id": "R50",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R50D8",
+      "restaurant_id": "R50",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 180,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R50D9",
+      "restaurant_id": "R50",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R51D0",
+      "restaurant_id": "R51",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 270,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R51D1",
+      "restaurant_id": "R51",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R51D2",
+      "restaurant_id": "R51",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 200,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R51D3",
+      "restaurant_id": "R51",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 150,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R51D4",
+      "restaurant_id": "R51",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 130,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R51D5",
+      "restaurant_id": "R51",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R51D6",
+      "restaurant_id": "R51",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 160,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R51D7",
+      "restaurant_id": "R51",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R51D8",
+      "restaurant_id": "R51",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 190,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R51D9",
+      "restaurant_id": "R51",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R52D0",
+      "restaurant_id": "R52",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 280,
+      "prep_time_min": 20,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R52D1",
+      "restaurant_id": "R52",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 230,
+      "prep_time_min": 25,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R52D2",
+      "restaurant_id": "R52",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 210,
+      "prep_time_min": 10,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R52D3",
+      "restaurant_id": "R52",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 160,
+      "prep_time_min": 15,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R52D4",
+      "restaurant_id": "R52",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 140,
+      "prep_time_min": 20,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R52D5",
+      "restaurant_id": "R52",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 260,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R52D6",
+      "restaurant_id": "R52",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 170,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R52D7",
+      "restaurant_id": "R52",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 340,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R52D8",
+      "restaurant_id": "R52",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 200,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R52D9",
+      "restaurant_id": "R52",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 310,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R53D0",
+      "restaurant_id": "R53",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 290,
+      "prep_time_min": 25,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R53D1",
+      "restaurant_id": "R53",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 240,
+      "prep_time_min": 10,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R53D2",
+      "restaurant_id": "R53",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 220,
+      "prep_time_min": 15,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R53D3",
+      "restaurant_id": "R53",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 170,
+      "prep_time_min": 20,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R53D4",
+      "restaurant_id": "R53",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 150,
+      "prep_time_min": 25,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R53D5",
+      "restaurant_id": "R53",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 270,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R53D6",
+      "restaurant_id": "R53",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 180,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R53D7",
+      "restaurant_id": "R53",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 350,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R53D8",
+      "restaurant_id": "R53",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 210,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R53D9",
+      "restaurant_id": "R53",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 320,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R54D0",
+      "restaurant_id": "R54",
+      "name": "Paneer Tikka",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 300,
+      "prep_time_min": 10,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R54D1",
+      "restaurant_id": "R54",
+      "name": "Jain Veg Pulao",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 250,
+      "prep_time_min": 15,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R54D2",
+      "restaurant_id": "R54",
+      "name": "Chilli Garlic Noodles",
+      "cuisine": "Chinese",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
+      "price": 230,
+      "prep_time_min": 20,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R54D3",
+      "restaurant_id": "R54",
+      "name": "Peanut Chutney Dosa",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "peanut"
+      ],
+      "price": 180,
+      "prep_time_min": 25,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R54D4",
+      "restaurant_id": "R54",
+      "name": "Curd Rice",
+      "cuisine": "South Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 0,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 160,
+      "prep_time_min": 10,
+      "rating": 4.6,
+      "available": true
+    },
+    {
+      "dish_id": "R54D5",
+      "restaurant_id": "R54",
+      "name": "Andhra Veg Curry Meal",
+      "cuisine": "Andhra",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [],
+      "price": 280,
+      "prep_time_min": 15,
+      "rating": 3.8,
+      "available": true
+    },
+    {
+      "dish_id": "R54D6",
+      "restaurant_id": "R54",
+      "name": "Egg Bhurji Pav",
+      "cuisine": "Street Food",
+      "veg_type": "egg",
+      "is_jain": false,
+      "spice_level": 2,
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
+      "price": 190,
+      "prep_time_min": 20,
+      "rating": 4.0,
+      "available": true
+    },
+    {
+      "dish_id": "R54D7",
+      "restaurant_id": "R54",
+      "name": "Chicken Biryani",
+      "cuisine": "Hyderabadi",
+      "veg_type": "nonveg",
+      "is_jain": false,
+      "spice_level": 3,
+      "allergens": [
+        "dairy"
+      ],
+      "price": 360,
+      "prep_time_min": 25,
+      "rating": 4.2,
+      "available": true
+    },
+    {
+      "dish_id": "R54D8",
+      "restaurant_id": "R54",
+      "name": "Jain Dal Khichdi",
+      "cuisine": "Gujarati",
+      "veg_type": "veg",
+      "is_jain": true,
+      "spice_level": 1,
+      "allergens": [],
+      "price": 220,
+      "prep_time_min": 10,
+      "rating": 4.4,
+      "available": true
+    },
+    {
+      "dish_id": "R54D9",
+      "restaurant_id": "R54",
+      "name": "Kaju Masala",
+      "cuisine": "North Indian",
+      "veg_type": "veg",
+      "is_jain": false,
+      "spice_level": 1,
+      "allergens": [
+        "tree_nut",
+        "dairy"
+      ],
+      "price": 330,
+      "prep_time_min": 15,
+      "rating": 4.6,
+      "available": true
+    }
+  ]
+}
