@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍽️ Twiggy Genie – AI-Powered Food Ordering Assistant
 
 Twiggy Genie is an AI-powered food ordering assistant that helps users discover restaurants, explore food items, apply dietary preferences, manage shopping carts, and preview orders through a conversational chat interface.
@@ -229,3 +230,7 @@ GitHub: https://github.com/Badhavath-Ashokkumar
 ## 📄 License
 
 This project is developed for educational, demonstration, and AI engineering purposes.
+=======
+# Twiggy-Genie
+AI-powered food ordering assistant using Gemini AI and Model Context Protocol (MCP)
+>>>>>>> 1189ce3d64a64332d6a5a0c27655a79d7b5a2483
